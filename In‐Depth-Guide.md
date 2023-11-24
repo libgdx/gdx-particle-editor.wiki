@@ -14,11 +14,11 @@ Next, you must determine how this particle effect is going to describe an action
 
 ## Classic and Wizard Modes
 
-Now let's get into using the editor to create particle effects. When you start Particle Park Pro, you are presented with options for Classic and Wizard modes. Classic is reminiscent of the old particle editor's layout. You have three areas for Preview, Effect Emitters, and the Emitter Properties. The size of these panels can be adjusted by dragging the borders between them.
+Now let's get into using the editor to create particle effects. When you start GDX Particle Editor, you are presented with options for Classic and Wizard modes. Classic is reminiscent of the old particle editor's layout. You have three areas for Preview, Effect Emitters, and the Emitter Properties. The size of these panels can be adjusted by dragging the borders between them.
 
 Wizard mode takes a different approach. The preview takes the main focus at the top while the rest of the panels can be paged through the carousel at the bottom. This is useful for maximizing the available space and presenting the workflow in a step by step fashion.
 
-You can switch between these modes at any time by clicking the home button, then selecting the mode you want to use. You will continue to edit the same particle effect that you've been working on. You can select "remember my choice" to automatically open to your preferred mode next time you open Particle Park Pro. If you want to switch modes quickly while you are working, press the key-combination Ctrl+TAB.
+You can switch between these modes at any time by clicking the home button, then selecting the mode you want to use. You will continue to edit the same particle effect that you've been working on. You can select "remember my choice" to automatically open to your preferred mode next time you open GDX Particle Editor. If you want to switch modes quickly while you are working, press the key-combination Ctrl+TAB.
 
 ## Controlling the preview
 
@@ -54,7 +54,7 @@ Now to the actual work of making a particle effect. Effects are composed of emit
 
 ### Emitters
 
-Particle Park Pro lists the emitters of the effect in the top left of the interface. In a new project, you should see the default flame. You can create a new emitter by clicking the "new" button. Rename it by clicking the entry in the list and typing a new name. You can also duplicate an existing emitter.
+GDX Particle Editor lists the emitters of the effect in the top left of the interface. In a new project, you should see the default flame. You can create a new emitter by clicking the "new" button. Rename it by clicking the entry in the list and typing a new name. You can also duplicate an existing emitter.
 
 The order of the emitters is important. The emitters at the top of the list are drawn first and the rest get drawn on top of them. You can click the buttons to move the selected emitter up/down or use drag and drop to rearrange them. To delete one, select an emitter and click the delete button or simply drag it off of the list.
 
@@ -77,7 +77,7 @@ When you right click and drag on the preview with the default particle effect, y
 Additive blending is a technique to combine overlapping colors to approach white. For example, the default flame effect uses additive blending to make the fire look really hot in the middle where all the particles overlap. The unfortunate thing is that this technique requires the background to be dark. It does not look that good when it's on a light background. Activate this option where it's appropriate.
 
 * **Behind**  
-Behind is a property that is not actively used in libGDX. It has been carried over from old editor to Particle Park Pro for posterity. You can possibly reference this value when you create the particle effect in code, but it does not do anything in the particle system directly.
+Behind is a property that is not actively used in libGDX. It has been carried over from old editor to GDX Particle Editor for posterity. You can possibly reference this value when you create the particle effect in code, but it does not do anything in the particle system directly.
 
 * **Continuous**  
 A continuous particle effect will loop endlessly until you stop it manually. Continuous is good for a fireplace flame. Continuous is not good for an explosion or firework that fizzles out quickly. Even if you are making a particle that is not continuous, it is common practice to enable continuous temporarily while you're editing the effect so you can see what it looks like without having to click the preview.
@@ -129,7 +129,7 @@ Using relative values is an important technique to use with **Rotation**. This c
 
 #### Movement
 
-Do not confuse rotation with **Angle**. Angle determines what direction the particle moves. If we want the particle to move to the right, set the value to 0. Up is 90, left is 180, and 270 is down. When you use a number field in Particle Park Pro, you're given a special slider that you can use Then you can use the graph to make the particles turn over time. You can do similar tricks with relative as seen above.
+Do not confuse rotation with **Angle**. Angle determines what direction the particle moves. If we want the particle to move to the right, set the value to 0. Up is 90, left is 180, and 270 is down. When you use a number field in GDX Particle Editor, you're given a special slider that you can use. Then you can modify the graph to make the particles turn over time. You can do similar tricks with relative as seen above.
 
 **Velocity** controls how fast the particles move in the given angle. As the angle changes, so does the direction of movement. There is no inertia in this particle system. The velocity changes direction immediately.
 
@@ -145,9 +145,9 @@ Transparency is very similar, though you'll use a graph to modify the timeline v
 
 ## Exporting and implementing in your libGDX game
 
-To save the particle effect, click the "Save" button. You will be prompted to choose a file. It will then copy your image files to the directory and create a text file. You can open this file in Particle Park Pro to make changes in the future. If your particle effect is ready to be implemented in your game, copy the file and the images into the assets folder of your libGDX project.
+To save the particle effect, click the "Save" button. You will be prompted to choose a file. It will then copy your image files to the directory and create a text file. You can open this file in GDX Particle Editor to make changes in the future. If your particle effect is ready to be implemented in your game, copy the file and the images into the assets folder of your libGDX project.
 
-See the article on using [2D particle effects](https://libgdx.com/wiki/graphics/2d/2d-particleeffects) in libGDX. Although Particle Park Pro exports a file and all of your individual images, the responsible thing to do is to combine those images in a texture atlas. This is important to make sure your game runs smoothly.
+See the article on using [2D particle effects](https://libgdx.com/wiki/graphics/2d/2d-particleeffects) in libGDX. Although GDX Particle Editor exports a file and all of your individual images, the responsible thing to do is to combine those images in a texture atlas. This is important to make sure your game runs smoothly.
 
 Once you have a decent amount of experience making particle effects, try modifying the emitters during runtime. Some visual effects can only be believable if they react to what's going on in the screen.
 
@@ -162,7 +162,7 @@ To prevent the app from using too much memory, a limit must be set to the maximu
 The default screen that the app opens to. If you checkmarked "Remember my choice" in the welcome screen, your choice is reflected here.
 
 * **Check for updates**
-The editor automatically checks GitHub to see if there is a new version of Particle Park Pro available every time the app is openedwhen this option is selected. This enables a clickable link in the lower left that would take you to the downloads page.
+The editor automatically checks GitHub to see if there is a new version of GDX Particle Editor available every time the app is opened when this option is selected. This enables a clickable link in the lower left that would take you to the downloads page.
 
 * **Presume file extension is .p**
 This app presumes that the extension for all particle effects is ".p". This is not exactly standardized within libGDX, so you are free to name your files with whatever extension you please. In that case, disable this option.
@@ -174,10 +174,10 @@ This app was created with the default pixel density of a standard 1920x1080 scre
 Keyboard shortcuts for undo/redo and the like are provided for convenience. Open the shortcuts menu, then click the field for the shortcut you want to modify. Press any key combination. All keyboard keys are viable along with the modifiers control, shift, alt, and command on mac computers. If there is a conflict, the affected shortcuts will turn red. Press escape while setting a key combination to clear the shortcut.
 
 * **Open Preferences Directory**
-This will open the directory that stores the preferences file for the app. This is the default path for all libGDX games and apps. Find the file "Particle Park Pro". You may modify this file or delete it entirely if the app is not functioning correctly.
+This will open the directory that stores the preferences file for the app. This is the default path for all libGDX games and apps. Find the file "GDX Particle Editor". You may modify this file or delete it entirely if the app is not functioning correctly.
 
 * **Open Log Directory**
-This will open the default log directory. Particle Park Pro will save a log file whenever the app crashes or if it can't open/save a file. You can see the last saved log file in this directory.
+This will open the default log directory (users/.gdxparticleeditor). GDX Particle Editor will save a log file whenever the app crashes or if it can't open/save a file. You can see the last saved log file in this directory.
 
 * **Reset to Defaults**
 This option will reset all options to their default values.
