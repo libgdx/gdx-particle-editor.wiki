@@ -71,7 +71,7 @@ Clicking an emitter in the Effect Emitters list makes it the selected emitter. I
 Before we get into the rest of the properties, we should go over the available options. Options are found at the end of the list.
 
 * **Attached**  
-When you right click and drag on the preview with the default particle effect, you'll see a trail of flame particles left behind. That's because the particles stay where they spawn at and do not follow the particle effect's position. Although this is a neat effect, this is not good for a thruster that should closely follow a rocket. When you select attached, it sticks to the particle effect and rocket.
+When you right click and drag on the preview with the default particle effect, you'll see a trail of flame particles left behind. That's because the particles stay where they spawn at and do not follow the particle effect's position. Although this is a neat effect, this is not good for a thruster that should closely follow a rocket. When you select attached, the emitter sticks to the rocket's position.
 
 * **Additive**
 Additive blending is a technique to combine overlapping colors to approach white. For example, the default flame effect uses additive blending to make the fire look really hot in the middle where all the particles overlap. The unfortunate thing is that this technique requires the background to be dark. It does not look that good when it's on a light background. Activate this option where it's appropriate.
@@ -80,7 +80,7 @@ Additive blending is a technique to combine overlapping colors to approach white
 Behind is a property that is not actively used in libGDX. It has been carried over from old editor to GDX Particle Editor for posterity. You can possibly reference this value when you create the particle effect in code, but it does not do anything in the particle system directly.
 
 * **Continuous**  
-A continuous particle effect will loop endlessly until you stop it manually. Continuous is good for a fireplace flame. Continuous is not good for an explosion or firework that fizzles out quickly. Even if you are making a particle that is not continuous, it is common practice to enable continuous temporarily while you're editing the effect so you can see what it looks like without having to click the preview.
+A continuous particle effect will loop endlessly until you stop it manually. Continuous is good for a fireplace flame. Continuous is not good for an explosion or firework that fizzles out quickly. Even if you are making a particle that is not continuous, it is common practice to enable continuous temporarily while you're editing the effect so you can see what it looks like without having to right click the preview.
 
 * **Pre-multiplied Alpha**
 Pre-multiplied Alpha is an alternative blending mode that expects RGB values to be multiplied by their transparency. If your texture atlas in game uses this feature, make sure to enable this option for all of your emitters. See [this article](https://web.archive.org/web/20160311211957/http://blogs.msdn.com/b/shawnhar/archive/2009/11/06/premultiplied-alpha.aspx) for more details. Keep in mind that this does affect your preview, so use particle images that have pre-multiplied alpha as well.
@@ -117,7 +117,7 @@ Min count is a little peculiar. Normally this particle generates 1 particle per 
 
 #### Spawn Position and Shape
 
-So far, the particles have been emanating from the point where we right clicked the preview. You can offset that point by changing the **X and Y Offset**. That's helpful when you want to attach a particle affect to a character or object, but its origin is not the center of the image. Another trick is to randomize the offset which will create a rectangular area where the particles will generate.
+So far, the particles have been emanating from the point where we right clicked the preview. You can offset that point by changing the **X and Y Offset**. That's helpful when you want to attach a particle affect to a character or object, but the particle origin is not the center of the image. Another trick is to randomize the offset which will create a rectangular area where the particles will generate.
 
 A more advanced way to do that is to set the **Spawn Shape**. There are several shapes to choose from. Point is the normal spawning shape. Square is similar to the previous technique. However, you can change the shape over time. Line is similar, but it's just a line from the origin to the relative coordinates specified. Ellipse adds a couple more options. Edges makes the particles spawn on the outer edge of the shape only. Side determines if the top or bottom of the shape edges will be used.
 
@@ -129,9 +129,9 @@ Using relative values is an important technique to use with **Rotation**. This c
 
 #### Movement
 
-Do not confuse rotation with **Angle**. Angle determines what direction the particle moves. If we want the particle to move to the right, set the value to 0. Up is 90, left is 180, and 270 is down. When you use a number field in GDX Particle Editor, you're given a special slider that you can use. Then you can modify the graph to make the particles turn over time. You can do similar tricks with relative as seen above.
+Do not confuse rotation with **Angle**. Angle determines what direction the particle moves. If we want the particle to move to the right, set the value to 0. Up is 90, left is 180, and 270 is down. When you want to change a number value in GDX Particle Editor, you can click the buttons to change it incrementally or hold the button to increase rapidly. You can also click inside the field to type a number. When you click in the field, you're given a slider that you can drag to change values dynamically. You can actually use the entire space of your monitor. This way you can focus on the preview. Once you set a satisfactory angle, you can modify the graph to make the particles turn over time. You can do similar tricks with relative as seen above.
 
-**Velocity** controls how fast the particles move in the given angle. As the angle changes, so does the direction of movement. There is no inertia in this particle system. The velocity changes direction immediately.
+**Velocity** controls how fast the particles move in the given angle. As the angle changes, so does the direction of movement. There is no inertia in this particle system. The velocity changes immediately.
 
 Velocity is closely tied to angle, but what if you want the particles to fall down as if affected by gravity? You wouldn't be incorrect in choosing the **Gravity** property, but the term "gravity" is a slight misnomer. Gravity in the real world is typically defined as meters per second per second. In libGDX particles, gravity is defined only as units per second. It's missing the other per second. What does that mean? An object will fall 9.807 meters per second per second on Earth. It will go faster and faster over time as it falls. In the game world, it will just fall at 9.807 pixels for second forever. Particle gravity is more like a vertical velocity that is not tied to the angle. You can still achieve an effect that looks like real gravity by setting a low and high value then modifying the graph. Look at that nice arc!
 
@@ -139,13 +139,13 @@ If gravity is vertical, then **Wind** is horizontal. Using it in combination wit
 
 #### Tint and Transparency
 
-Tint changes the color of the particle. As with all tinting in libGDX, it works best with a white image. Shades of gray and transparency are okay for variation and texture, but tinting does not work at all with black. You can click the node to bring up the color picker. Use a color swatch or mix your own color. You can save your own custom colors for use later by clicking the add button. To change the color over the lifespan of the particle, you'll need to create more nodes. Click anywhere in the bar to create a new node. You can drag the node around to change the timing. Right click or double click to remove a node.
+Tint changes the color of the particle. As with all tinting in libGDX, it works best with a white image. Shades of gray and transparency are okay for variation and texture, but tinting does not work at all with black. You can click the node to bring up the color picker. Use a color swatch or mix your own color. You can save your own custom colors for use later by clicking the add button. Just keep in mind that you can only set the tint, not the alpha here. To change the color over the lifespan of the particle, you'll need to create more nodes. Click anywhere in the bar to create a new node. You can drag the node around to change the timing. Right click or double click to remove a node.
 
 Transparency is very similar, though you'll use a graph to modify the timeline values. Moving the node to the top makes the particles opaque. Moving the node down makes it transparent. You typically need to make your particles start and end being either transparent or have a size of zero. It's usually not appealing to see particles appear and disappear abruptly.
 
 ## Exporting and implementing in your libGDX game
 
-To save the particle effect, click the "Save" button. You will be prompted to choose a file. It will then copy your image files to the directory and create a text file. You can open this file in GDX Particle Editor to make changes in the future. If your particle effect is ready to be implemented in your game, copy the file and the images into the assets folder of your libGDX project.
+To save the particle effect, click the "Save" button. You will be prompted to choose a file. By default, it will copy your image files to the directory and create a text file. You can open this file in GDX Particle Editor to make changes in the future. If your particle effect is ready to be implemented in your game, copy the file and the images into the assets folder of your libGDX project.
 
 See the article on using [2D particle effects](https://libgdx.com/wiki/graphics/2d/2d-particleeffects) in libGDX. Although GDX Particle Editor exports a file and all of your individual images, the responsible thing to do is to combine those images in a texture atlas. This is important to make sure your game runs smoothly.
 
@@ -165,7 +165,10 @@ The default screen that the app opens to. If you checkmarked "Remember my choice
 The editor automatically checks GitHub to see if there is a new version of GDX Particle Editor available every time the app is opened when this option is selected. This enables a clickable link in the lower left that would take you to the downloads page.
 
 * **Presume file extension is .p**
-This app presumes that the extension for all particle effects is ".p". This is not exactly standardized within libGDX, so you are free to name your files with whatever extension you please. In that case, disable this option.
+This app presumes that the extension for all particle effects is ".p". This is not exactly standardized within libGDX, so you are free to name your files with whatever extension you please. In that case, disable this option so that the file pickers will not enforce the extension.
+
+* **Export images with saved file**
+If you do not want to copy the particle's images to the directory where you save the particle file, uncheck this option. Just remember that if you are to open this particle in the future, you will have to use the dialog to locate the image files.
 
 * **UI Scale**
 This app was created with the default pixel density of a standard 1920x1080 screen in mind. If you are using a 4K or similar setup, you may want to change the UI scale so that it's large enough to see clearly. When you select a size, click apply. You'll have to click again to approve the new size, otherwise it will reset to the previous value.
