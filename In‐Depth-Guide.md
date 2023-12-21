@@ -83,10 +83,10 @@ Behind is a property that is not actively used in libGDX. It has been carried ov
 A continuous particle effect will loop endlessly until you stop it manually. Continuous is good for a fireplace flame. Continuous is not good for an explosion or firework that fizzles out quickly. Even if you are making a particle that is not continuous, it is common practice to enable continuous temporarily while you're editing the effect so you can see what it looks like without having to right click the preview.
 
 * **Aligned**
-Particles can have movement and they also be rotated. Sometimes you
+Particles can have movement and they also can be rotated. Sometimes you want them to be rotated based on their movement. You can accomplish this by selecting "Aligned". This will add the angle of movement to the rotation.
 
 * **Pre-multiplied Alpha**
-Pre-multiplied Alpha is an alternative blending mode that expects RGB values to be multiplied by their transparency. If your texture atlas in game uses this feature, make sure to enable this option for all of your emitters. See [this article](https://web.archive.org/web/20160311211957/http://blogs.msdn.com/b/shawnhar/archive/2009/11/06/premultiplied-alpha.aspx) for more details. Keep in mind that this does affect your preview, so use particle images that have pre-multiplied alpha as well.
+Pre-multiplied Alpha is an alternative blending mode that expects RGB values to be multiplied by their transparency. If your images use this feature, make sure to enable this option for all of your emitters. See [this article](https://web.archive.org/web/20160311211957/http://blogs.msdn.com/b/shawnhar/archive/2009/11/06/premultiplied-alpha.aspx) for more details. Keep in mind that this does affect your preview, so use particle images that have pre-multiplied alpha as well.
 
 #### Choosing the right images
 
