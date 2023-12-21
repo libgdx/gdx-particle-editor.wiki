@@ -32,4 +32,4 @@ See the introductory [wiki article](https://libgdx.com/wiki/tools/2d-particle-ed
 
 ### Particles In-Depth
 
-For a more thorough overview, see the [In-Depth Guide](https://github.com/raeleus/Particle-Park-Pro/wiki/In%E2%80%90Depth-Guide) to learn all the aspects of GDX Particle Editor
+For a more thorough overview, see the [In-Depth Guide](https://github.com/libgdx/gdx-particle-editor/wiki/In%E2%80%90Depth-Guide) to learn all the aspects of GDX Particle Editor
