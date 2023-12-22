@@ -70,20 +70,20 @@ Clicking an emitter in the Effect Emitters list makes it the selected emitter. I
 
 Before we get into the rest of the properties, we should go over the available options. Options are found at the end of the list.
 
-* **Attached**  
-When you right click and drag on the preview with the default particle effect, you'll see a trail of flame particles left behind. That's because the particles stay where they spawn at and do not follow the particle effect's position. Although this is a neat effect, this is not good for a thruster that should closely follow a rocket. When you select attached, the emitter sticks to the rocket's position.
-
 * **Additive**
 Additive blending is a technique to combine overlapping colors to approach white. For example, the default flame effect uses additive blending to make the fire look really hot in the middle where all the particles overlap. The unfortunate thing is that this technique requires the background to be dark. It does not look that good when it's on a light background. Activate this option where it's appropriate.
 
-* **Behind**  
-Behind is a property that is not actively used in libGDX. It has been carried over from old editor to GDX Particle Editor for posterity. You can possibly reference this value when you create the particle effect in code, but it does not do anything in the particle system directly.
+* **Attached**  
+When you right click and drag on the preview with the default particle effect, you'll see a trail of flame particles left behind. That's because the particles stay where they spawn at and do not follow the particle effect's position. Although this is a neat effect, this is not good for a thruster that should closely follow a rocket. When you select attached, the emitter sticks to the rocket's position.
 
 * **Continuous**  
 A continuous particle effect will loop endlessly until you stop it manually. Continuous is good for a fireplace flame. Continuous is not good for an explosion or firework that fizzles out quickly. Even if you are making a particle that is not continuous, it is common practice to enable continuous temporarily while you're editing the effect so you can see what it looks like without having to right click the preview.
 
 * **Aligned**
 Particles can have movement and they also can be rotated. Sometimes you want them to be rotated based on their movement. You can accomplish this by selecting "Aligned". This will add the angle of movement to the rotation.
+
+* **Behind**  
+Behind is a property that is not actively used in libGDX. It has been carried over from old editor to GDX Particle Editor for posterity. You can possibly reference this value when you create the particle effect in code, but it does not do anything in the particle system directly.
 
 * **Pre-multiplied Alpha**
 Pre-multiplied Alpha is an alternative blending mode that expects RGB values to be multiplied by their transparency. If your images use this feature, make sure to enable this option for all of your emitters. See [this article](https://web.archive.org/web/20160311211957/http://blogs.msdn.com/b/shawnhar/archive/2009/11/06/premultiplied-alpha.aspx) for more details. Keep in mind that this does affect your preview, so use particle images that have pre-multiplied alpha as well.
@@ -102,7 +102,7 @@ If you want to go back to the default ball image, simply click the "Default" but
 
 You have the images. Now let's control how these particles are created.
 
-**Duration** describes how long your emitter is going to emit particles. **Life** describes how long each one of those particles is going to live. Many of the proceeding options that change values over time are going to operate in the span of the emitter's duration or during the particle's life. The quick way to tell the difference is to look at the graphs for each an read the label.
+**Duration** describes how long your emitter is going to emit particles. **Life** describes how long each one of those particles is going to live. Many of the proceeding options that change values over time are going to operate in the span of the emitter's duration or during the particle's life. The quick way to tell the difference is to look at the graphs for each and read the label.
 
 These values are defined in milliseconds. So if you want an emitter to last 4 seconds, type 4000 as the duration. That would be 4 seconds every time you start the particle effect. What if you want some variety? Sometimes it'll be 2 seconds long? At other times 5 seconds? You can define a range by clicking the expand button. Enter the minimum and maximum values. A random value will be chosen between these two numbers every time you run the effect.
 
@@ -116,7 +116,7 @@ Imagine you want your emitter to start slow, go fast, then slow down again inste
 
 You've generated a lot of particles. 2000 active particles is a bit excessive. You can use **Count** property to restrict how many particles can exist at a time. Set the max to 200. Be careful with this setting though. An extreme difference between the natural count and the maximum count will result in your emission looking spotty over time.
 
-Min count is a little peculiar. Normally this particle generates 1 particle per second. If you increase the min count to 10 it will create 10 particles instead of 1. It artificially increases the particle count until it's within the range. This actually might be useful if you need an effect to be full right away instead of building up to capacity.
+Min count is a little peculiar. Normally this particle generates 1 particle per second. If you increase the min count to 10 it will create 10 particles instead of 1 at the start of the effect. It artificially increases the particle count until it's within the range. This actually might be useful if you need an effect to be full right away instead of building up to capacity.
 
 #### Spawn Position and Shape
 
