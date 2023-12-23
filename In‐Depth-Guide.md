@@ -146,11 +146,11 @@ Tint changes the color of the particle. As with all tinting in libGDX, it works 
 
 Transparency is very similar, though you'll use a graph to modify the timeline values. Moving the node to the top makes the particles opaque. Moving the node down makes it transparent. You typically need to make your particles start and end being either transparent or have a size of zero. It's usually not appealing to see particles appear and disappear abruptly.
 
-## Exporting and implementing in your libGDX game
+## Saving and implementing in your libGDX game
 
-To save the particle effect, click the "Save" button. You will be prompted to choose a file. By default, it will copy your image files to the directory and create a text file. You can open this file in GDX Particle Editor to make changes in the future. If your particle effect is ready to be implemented in your game, copy the file and the images into the assets folder of your libGDX project.
+To save the particle effect, click the "Save" button. You will be prompted to choose a file. By default, it will copy your image files to the directory and create a text file. You can open this file in GDX Particle Editor by clicking "Open". If your particle effect is ready to be implemented in your game, copy the file and the images into the assets folder of your libGDX project. You can also just click "Export" in the editor to save a copy of the particle effect without affecting the original file.
 
-See the article on using [2D particle effects](https://libgdx.com/wiki/graphics/2d/2d-particleeffects) in libGDX. Although GDX Particle Editor exports a file and all of your individual images, the responsible thing to do is to combine those images in a texture atlas. This is important to make sure your game runs smoothly.
+See the article on using [2D particle effects](https://libgdx.com/wiki/graphics/2d/2d-particleeffects) in libGDX. Although GDX Particle Editor exports the individual images, the responsible thing to do is to combine those images in a texture atlas. This is important to make sure your game runs smoothly. Please note that when you pack your texture atlas, you need to disable rotation and stripwhitespacex/stripwhitespacey for maximum compatibility.
 
 Once you have a decent amount of experience making particle effects, try modifying the emitters during runtime. Some visual effects can only be believable if they react to what's going on in the screen.
 
