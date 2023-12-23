@@ -171,7 +171,7 @@ The editor automatically checks GitHub to see if there is a new version of GDX P
 This app presumes that the extension for all particle effects is ".p". This is not exactly standardized within libGDX, so you are free to name your files with whatever extension you please. In that case, disable this option so that the file pickers will not enforce the extension.
 
 * **Export images with saved file**
-If you do not want to copy the particle's images to the directory where you save the particle file, uncheck this option. Just remember that if you are to open this particle in the future, you will have to use the dialog to locate the image files.
+If you do not want to copy the particle's images to the directory where you save the particle file, uncheck this option. Just remember that if you are to open this particle in the future, you will have to use the provided dialog to locate the image files.
 
 * **UI Scale**
 This app was created with the default pixel density of a standard 1920x1080 screen in mind. If you are using a 4K or similar setup, you may want to change the UI scale so that it's large enough to see clearly. When you select a size, click apply. You'll have to click again to approve the new size, otherwise it will reset to the previous value.
@@ -183,10 +183,10 @@ Keyboard shortcuts for undo/redo and the like are provided for convenience. Open
 This will open the directory that stores the preferences file for the app. This is the default path for all libGDX games and apps. Find the file "GDX Particle Editor". You may modify this file or delete it entirely if the app is not functioning correctly.
 
 * **Open Log Directory**
-This will open the default log directory (users/.gdxparticleeditor). GDX Particle Editor will save a log file whenever the app crashes or if it can't open/save a file. You can see the last saved log file in this directory.
+This will open the default log directory (users/username/.gdxparticleeditor). GDX Particle Editor will save a log file whenever the app crashes or if it can't open/save a file. You can see the last saved log file in this directory.
 
 * **Reset to Defaults**
 This option will reset all options to their default values.
 
 * **Open GitHub Page**
-This will open the GitHub page for the app. You will find downloadable resources and wiki articles including this one.
+This will open the GitHub page for the app. You will find downloadable resources and wiki articles (including this one).
