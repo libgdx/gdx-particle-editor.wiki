@@ -1,5 +1,7 @@
 Learn how to create a particle effects by following this guide! This is the text version of the tutorial video on GDX Particle Editor: https://youtu.be/8WlCWzoJEeY
 
+![title](https://github.com/libgdx/gdx-particle-editor/assets/12948924/cc5825f4-674a-4e9d-a1d4-159e5ac799fd)
+
 ## What makes a good particle effect?
 
 It's very easy to go overboard with particles. Particles aren't too expensive on their own since they are automatically pooled and can benefit from using a TextureAtlas. However, if your explosion consists of a thousand particles and you're creating explosions all over the screen, you're going to see a slowdown. A successful particle effect can achieve its visual objective with a minimal amount of particles. Ask yourself the following questions:
@@ -10,7 +12,11 @@ Particle effects have the benefit of being randomly generated. No two runs of an
 
 ### What story is the particle effect going to tell?
 
-Next, you must determine how this particle effect is going to describe an action happening on screen. This is the difference between "a fish flopping into the water" versus "the fish thrusting itself into the big drink with a ferocity unlike anything you've seen before". Each effect tells a story. Avoid making particles just for "juice". Sure, your game might benefit from the added pop, but the player might just interpret this as distracting trash.
+Next, you must determine how this particle effect is going to describe an action happening on screen. This is the difference between "a fish flopping into the water" versus "the fish thrusting itself into the big drink with a ferocity unlike anything you've seen before".
+
+![splash](https://github.com/libgdx/gdx-particle-editor/assets/12948924/242d97d8-c207-4031-8b7d-08f7100dcdab)
+
+Each effect tells a story. Avoid making particles just for "juice". Sure, your game might benefit from the added pop, but the player might just interpret this as distracting trash.
 
 ## Classic and Wizard Modes
 
