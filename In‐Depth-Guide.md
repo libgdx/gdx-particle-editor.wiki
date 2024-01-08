@@ -1,4 +1,4 @@
-Learn how to create a particle effects by following this guide!
+Learn how to create a particle effects by following this guide! This is the text version of the tutorial video on GDX Particle Editor: https://youtu.be/8WlCWzoJEeY
 
 ## What makes a good particle effect?
 
@@ -89,6 +89,9 @@ Behind is a property that is not actively used in libGDX. It has been carried ov
 Pre-multiplied Alpha is an alternative blending mode that expects RGB values to be multiplied by their transparency. If your images use this feature, make sure to enable this option for all of your emitters. See [this article](https://web.archive.org/web/20160311211957/http://blogs.msdn.com/b/shawnhar/archive/2009/11/06/premultiplied-alpha.aspx) for more details. Keep in mind that this does affect your preview, so use particle images that have pre-multiplied alpha as well.
 
 #### Choosing the right images
+
+Download sample images: [particle-images.zip](https://github.com/libgdx/gdx-particle-editor/files/13857004/particle-images.zip)
+
 
 One emitter property of note is the **Images** property. You are provided a basic, spherical image by default which will work fine for all of your basic effects. The best effects are achieved with using unique images to give it a sort of texture. Check out the sample images provided with the project to get a better idea.
 
