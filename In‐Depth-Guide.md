@@ -49,11 +49,17 @@ For the remainder of this tutorial, we'll use the Classic mode of the editor.
 
 The camera in the preview is fully controllable. Click and drag within the preview to pan the camera. Use the scroll wheel or click the zoom buttons to zoom in and out. Click the reset button to restore the zoom and reset the camera position.
 
+![preview](https://github.com/libgdx/gdx-particle-editor/assets/12948924/27f6f9e4-66d4-4703-b085-c09181e09786)
+
 Right click re-positions the effect. This is not the same as panning the camera. Notice the flame trail as you drag the right mouse button.
 
 The default effect plays repeatedly because the "Continuous" option is selected. For emitters that are not continuous, you'll have to right click the preview to restart. You can also hold right click to repeat the effect as if it were continuous.
 
-Click the settings button to open the preview settings. There are many available options:
+Click the settings button to open the preview settings.
+
+![preview-settings](https://github.com/libgdx/gdx-particle-editor/assets/12948924/c88ebdc5-527d-40a1-90c0-a75c61ea805d)
+
+There are many available options:
 * **Pixels per meter**  
 If your game does not use pixels for world units, change the PPM here to match the units in your world. This ensures that your particle isn't too large or small when you include it in your game.
 * **Delta multiplier**  
