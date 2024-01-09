@@ -8,13 +8,18 @@ It's very easy to go overboard with particles. Particles aren't too expensive on
 
 ### Does it have to be a particle effect?
 
-Particle effects have the benefit of being randomly generated. No two runs of an effect are going to look exactly the same. For certain games that's ideal. If you can get away with just using a sprite or an animation, however, you'll save yourself a few draw calls. In fact, if you're hand drawing an animation frame by frame you can realize some impressive visuals impossible to replicate with particles. Plus, some games just don't look good with particles. The artistic styles might not match.
+Particle effects have the benefit of being randomly generated. No two runs of an effect are going to look exactly the same. For certain games that's ideal. If you can get away with just using a sprite or an animation, however, you'll save yourself a few draw calls. In fact, if you're hand drawing an animation frame by frame you can realize some impressive visuals impossible to replicate with particles.
+
+![hand-drawn](https://github.com/libgdx/gdx-particle-editor/assets/12948924/91ba6882-864c-4ded-bbc1-f0b3fe4d40bd)
+
+Plus, some games just don't look good with particles. The artistic styles might not match.
 
 ### What story is the particle effect going to tell?
 
 Next, you must determine how this particle effect is going to describe an action happening on screen. This is the difference between "a fish flopping into the water" versus "the fish thrusting itself into the big drink with a ferocity unlike anything you've seen before".
 
-![splash](https://github.com/libgdx/gdx-particle-editor/assets/12948924/242d97d8-c207-4031-8b7d-08f7100dcdab)
+![splash](https://github.com/libgdx/gdx-particle-editor/assets/12948924/242d97d8-c207-4031-8b7d-08f7100dcdab) 
+![splash extra](https://github.com/libgdx/gdx-particle-editor/assets/12948924/b7042988-4c26-483c-9570-31a538a1c4c9)
 
 Each effect tells a story. Avoid making particles just for "juice". Sure, your game might benefit from the added pop, but the player might just interpret this as distracting trash.
 
