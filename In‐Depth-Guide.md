@@ -25,9 +25,17 @@ Each effect tells a story. Avoid making particles just for "juice". Sure, your g
 
 ## Classic and Wizard Modes
 
-Now let's get into using the editor to create particle effects. When you start GDX Particle Editor, you are presented with options for Classic and Wizard modes. Classic is reminiscent of the old particle editor's layout. You have three areas for Preview, Effect Emitters, and the Emitter Properties. The size of these panels can be adjusted by dragging the borders between them.
+Now let's get into using the editor to create particle effects. When you start GDX Particle Editor, you are presented with options for Classic and Wizard modes. 
+
+![home](https://github.com/libgdx/gdx-particle-editor/assets/12948924/0996ea6e-7c78-4dfa-8ce0-64e27acc9d17)
+
+Classic is reminiscent of the old particle editor's layout. You have three areas for Preview, Effect Emitters, and the Emitter Properties. The size of these panels can be adjusted by dragging the borders between them.
+
+![classic](https://github.com/libgdx/gdx-particle-editor/assets/12948924/7e362d5f-e9a4-40a4-8d8f-82ddd4c64ac5)
 
 Wizard mode takes a different approach. The preview takes the main focus at the top while the rest of the panels can be paged through the carousel at the bottom. This is useful for maximizing the available space and presenting the workflow in a step by step fashion.
+
+![wizard](https://github.com/libgdx/gdx-particle-editor/assets/12948924/a1b31501-73bf-43f1-8ca3-724121939879)
 
 You can switch between these modes at any time by clicking the home button, then selecting the mode you want to use. You will continue to edit the same particle effect that you've been working on. You can select "remember my choice" to automatically open to your preferred mode next time you open GDX Particle Editor. If you want to switch modes quickly while you are working, press the key-combination Ctrl+TAB.
 
