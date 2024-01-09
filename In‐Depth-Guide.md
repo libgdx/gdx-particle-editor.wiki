@@ -41,7 +41,7 @@ You can switch between these modes at any time by clicking the home button in th
 
 ![home button](https://github.com/libgdx/gdx-particle-editor/assets/12948924/affdeee7-ab2c-4303-a196-6f4f5ce9c444)
 
-Then selecting the mode you want to use. You will continue to edit the same particle effect that you've been working on. You can select "remember my choice" to automatically open to your preferred mode next time you open GDX Particle Editor. If you want to switch modes quickly while you are working, press the key-combination Ctrl+TAB.
+Then select the mode you want to use. You will continue to edit the same particle effect that you've been working on. You can select "remember my choice" to automatically open to your preferred mode next time you open GDX Particle Editor. If you want to switch modes quickly while you are working, press the key-combination Ctrl+TAB.
 
 ## Controlling the preview
 
