@@ -93,7 +93,13 @@ You may want to use a prebuilt template to start a new effect. Click the templat
 
 ### Emitter Properties
 
-Clicking an emitter in the Effect Emitters list makes it the selected emitter. Its properties are shown on the right side. These describe the behavior and appearance of the emitter and the particles it creates. There is a selection of default emitters that are always visible. You can add or remove optional emitters by clicking the properties button and check marking which ones to include. Note that unchecking a property doesn't just hide that option. It disables that feature entirely.
+Clicking an emitter in the Effect Emitters list makes it the selected emitter. Its properties are shown on the right side. These describe the behavior and appearance of the emitter and the particles it creates. There is a selection of default emitters that are always visible.
+
+![emitters](https://github.com/libgdx/gdx-particle-editor/assets/12948924/5e14021e-0ae6-4a5d-af7b-b64378467d0e)
+
+You can add or remove optional emitters by clicking the properties button and check marking which ones to include. Note that unchecking a property doesn't just hide that option. It disables that feature entirely.
+
+![add-property](https://github.com/libgdx/gdx-particle-editor/assets/12948924/b1e72ff3-79c0-40fd-9590-deb8b4ee8100) ![add-property-list](https://github.com/libgdx/gdx-particle-editor/assets/12948924/3d889695-a820-4090-87c3-32f1da2a9cae)
 
 #### Options
 
