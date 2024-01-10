@@ -105,6 +105,8 @@ You can add or remove optional emitters by clicking the properties button and ch
 
 Before we get into the rest of the properties, we should go over the available options. Options are found at the end of the list.
 
+![options](https://github.com/libgdx/gdx-particle-editor/assets/12948924/82576204-2b00-4d59-8d15-5d006a27006b)
+
 * **Additive**
 Additive blending is a technique to combine overlapping colors to approach white. For example, the default flame effect uses additive blending to make the fire look really hot in the middle where all the particles overlap. The unfortunate thing is that this technique requires the background to be dark. It does not look that good when it's on a light background. Activate this option where it's appropriate.
 
@@ -125,10 +127,13 @@ Pre-multiplied Alpha is an alternative blending mode that expects RGB values to 
 
 #### Choosing the right images
 
+One emitter property of note is the **Images** property. You are provided a basic, spherical image by default which will work fine for all of your basic effects.
+
+![images](https://github.com/libgdx/gdx-particle-editor/assets/12948924/cdf9e1c9-1f2f-46c0-8f7e-249b2649900a)
+
+The best effects are achieved with using unique images to give it a sort of texture. Check out the sample images provided with the project to get a better idea.
+
 Download sample images: [particle-images.zip](https://github.com/libgdx/gdx-particle-editor/files/13857004/particle-images.zip)
-
-
-One emitter property of note is the **Images** property. You are provided a basic, spherical image by default which will work fine for all of your basic effects. The best effects are achieved with using unique images to give it a sort of texture. Check out the sample images provided with the project to get a better idea.
 
 You can click "Add" and select one of these images to add it to the list. Because the sprite mode is set to single, only the first image in the list is used. You can reorder the list with the buttons or by dragging and dropping to make your chosen image the first one. You can also just delete the images you don't intend on using.
 
@@ -141,6 +146,9 @@ If you want to go back to the default ball image, simply click the "Default" but
 You have the images. Now let's control how these particles are created.
 
 **Duration** describes how long your emitter is going to emit particles. **Life** describes how long each one of those particles is going to live. Many of the proceeding options that change values over time are going to operate in the span of the emitter's duration or during the particle's life. The quick way to tell the difference is to look at the graphs for each and read the label.
+
+![duration](https://github.com/libgdx/gdx-particle-editor/assets/12948924/ffab8719-96c4-4120-88ab-d296399ba378) ![life](https://github.com/libgdx/gdx-particle-editor/assets/12948924/d9f1220c-ee49-4a5b-9139-37926cdc19df)
+
 
 These values are defined in milliseconds. So if you want an emitter to last 4 seconds, type 4000 as the duration. That would be 4 seconds every time you start the particle effect. What if you want some variety? Sometimes it'll be 2 seconds long? At other times 5 seconds? You can define a range by clicking the expand button. Enter the minimum and maximum values. A random value will be chosen between these two numbers every time you run the effect.
 
