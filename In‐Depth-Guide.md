@@ -149,8 +149,9 @@ You have the images. Now let's control how these particles are created.
 
 ![duration](https://github.com/libgdx/gdx-particle-editor/assets/12948924/ffab8719-96c4-4120-88ab-d296399ba378) ![life](https://github.com/libgdx/gdx-particle-editor/assets/12948924/d9f1220c-ee49-4a5b-9139-37926cdc19df)
 
-
 These values are defined in milliseconds. So if you want an emitter to last 4 seconds, type 4000 as the duration. That would be 4 seconds every time you start the particle effect. What if you want some variety? Sometimes it'll be 2 seconds long? At other times 5 seconds? You can define a range by clicking the expand button. Enter the minimum and maximum values. A random value will be chosen between these two numbers every time you run the effect.
+
+![expand](https://github.com/libgdx/gdx-particle-editor/assets/12948924/2c9769f7-6505-429e-8408-219c183f2d6e) ![expanded](https://github.com/libgdx/gdx-particle-editor/assets/12948924/adb77f41-0ece-4005-a9ef-343189216328)
 
 Perhaps you don't want the emitter to start right way. Set a **Delay** (available from the add property menu). Using this in conjunction with duration can help chain multiple emitters together to make it appear as if one emitter happens after another.
 
