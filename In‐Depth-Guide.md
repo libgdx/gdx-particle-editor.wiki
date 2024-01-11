@@ -89,9 +89,11 @@ The order of the emitters is important. The emitters at the top of the list are 
 
 If you want to open a previously saved particle effect, you can open it with the "Open" button. All the emitters of the effect will be loaded. What if you want to combine emitters with your existing effect? Very simply use the "Merge" button to keep all of your existing emitters and load the new ones.
 
+![emitters](https://github.com/libgdx/gdx-particle-editor/assets/12948924/4400e83b-d850-4817-823d-834d73a27cd3)
+
 You may want to use a prebuilt template to start a new effect. Click the template button. Blank gives you a clean slate with no added options. That can actually be tedious to work with, so use another template that closely resembles the effect you want to make. Each one tries to highlight different techniques that can achieve some extraordinary results.
 
-![emitters](https://github.com/libgdx/gdx-particle-editor/assets/12948924/4400e83b-d850-4817-823d-834d73a27cd3)
+![template](https://github.com/libgdx/gdx-particle-editor/assets/12948924/e23a1c63-f887-4394-ab41-70033e6c808a)
 
 ### Emitter Properties
 
