@@ -163,7 +163,7 @@ Perhaps you don't want the emitter to start right way. Set a **Delay** (availabl
 
 But what's the meaning of this high and low? This is to change the emission value over time. For example, you may want your emitter to start slow and then go fast. Set the low to 10 and the high to 100. Nothing seems to have changed yet because we haven't adjusted the graph. Low is the bottom of the graph. High is the top. The x-axis is the duration of the emitter. The left is the very start of the effect. The right is when the emitter duration is complete and is done. We want to start low, then go high. Drag the starting node down to the bottom. Create a new node by clicking the graph. Drag it to the top right.
 
-![emission](https://github.com/libgdx/gdx-particle-editor/assets/12948924/756eaf05-0886-4699-ac0d-907fb08c610a)
+![emission-graph-1](https://github.com/libgdx/gdx-particle-editor/assets/12948924/aabe2c46-c203-456f-b82d-dd50ac4a4db5)
 
 Imagine you want your emitter to start slow, go fast, then slow down again instead. Move the high point to the middle of the graph, then add a new node. Move that to the bottom right. It might easier to position nodes if you expand the graph. Click the plus button. You get percentage labels and more space to work with. If you accidentally created an extra node, you can right click or double click the node to delete it.
 
@@ -171,13 +171,19 @@ Imagine you want your emitter to start slow, go fast, then slow down again inste
 
 You've generated a lot of particles. 2000 active particles is a bit excessive. You can use **Count** property to restrict how many particles can exist at a time. Set the max to 200. Be careful with this setting though. An extreme difference between the natural count and the maximum count will result in your emission looking spotty over time.
 
+![count-max](https://github.com/libgdx/gdx-particle-editor/assets/12948924/538298be-39de-4db7-94c9-7abd367e9420)
+
 Min count is a little peculiar. Normally this particle generates 1 particle per second. If you increase the min count to 10 it will create 10 particles instead of 1 at the start of the effect. It artificially increases the particle count until it's within the range. This actually might be useful if you need an effect to be full right away instead of building up to capacity.
 
 #### Spawn Position and Shape
 
 So far, the particles have been emanating from the point where we right clicked the preview. You can offset that point by changing the **X and Y Offset**. That's helpful when you want to attach a particle affect to a character or object, but the particle origin is not the center of the image. Another trick is to randomize the offset which will create a rectangular area where the particles will generate.
 
+![offset](https://github.com/libgdx/gdx-particle-editor/assets/12948924/e9ed0b33-1a7d-44e5-8948-c65cba3594ce)
+
 A more advanced way to do that is to set the **Spawn Shape**. There are several shapes to choose from. Point is the normal spawning shape. Square is similar to the previous technique. However, you can change the shape over time. Line is similar, but it's just a line from the origin to the relative coordinates specified. Ellipse adds a couple more options. Edges makes the particles spawn on the outer edge of the shape only. Side determines if the top or bottom of the shape edges will be used.
+
+![spawn-shape-square](https://github.com/libgdx/gdx-particle-editor/assets/12948924/a1e8f99f-46d8-4679-9c23-46134e3ae698)
 
 #### Size and Rotation
 
