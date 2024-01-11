@@ -155,11 +155,19 @@ These values are defined in milliseconds. So if you want an emitter to last 4 se
 
 Perhaps you don't want the emitter to start right way. Set a **Delay** (available from the add property menu). Using this in conjunction with duration can help chain multiple emitters together to make it appear as if one emitter happens after another.
 
-**Emission** sets how many particles are created per second. A higher number means more particles are generated over time. You can set a range here if you want. A range means that you'll have a different emission every time the particle effect is run. But what's the meaning of this high and low? This is to change the emission value over time.
+![delay](https://github.com/libgdx/gdx-particle-editor/assets/12948924/b6d8a2be-1ef2-4d33-b534-2d64df0ccab8)
 
-For example, you may want your emitter to start slow and then go fast. Set the low to 10 and the high to 100. Nothing seems to have changed yet because we haven't adjusted the graph. Low is the bottom of the graph. High is the top. The x-axis is the duration of the emitter. The left is the very start of the effect. The right is when the emitter duration is complete and is done. We want to start low, then go high. Drag the starting node down to the bottom. Create a new node by clicking the graph. Drag it to the top right.
+**Emission** sets how many particles are created per second. A higher number means more particles are generated over time. You can set a range here if you want. A range means that you'll have a different emission every time the particle effect is run.
+
+![emission](https://github.com/libgdx/gdx-particle-editor/assets/12948924/756eaf05-0886-4699-ac0d-907fb08c610a)
+
+But what's the meaning of this high and low? This is to change the emission value over time. For example, you may want your emitter to start slow and then go fast. Set the low to 10 and the high to 100. Nothing seems to have changed yet because we haven't adjusted the graph. Low is the bottom of the graph. High is the top. The x-axis is the duration of the emitter. The left is the very start of the effect. The right is when the emitter duration is complete and is done. We want to start low, then go high. Drag the starting node down to the bottom. Create a new node by clicking the graph. Drag it to the top right.
+
+![emission](https://github.com/libgdx/gdx-particle-editor/assets/12948924/756eaf05-0886-4699-ac0d-907fb08c610a)
 
 Imagine you want your emitter to start slow, go fast, then slow down again instead. Move the high point to the middle of the graph, then add a new node. Move that to the bottom right. It might easier to position nodes if you expand the graph. Click the plus button. You get percentage labels and more space to work with. If you accidentally created an extra node, you can right click or double click the node to delete it.
+
+![emission-graph-2](https://github.com/libgdx/gdx-particle-editor/assets/12948924/5ca4b2ba-b714-4c34-b659-b3bb0395de29)
 
 You've generated a lot of particles. 2000 active particles is a bit excessive. You can use **Count** property to restrict how many particles can exist at a time. Set the max to 200. Be careful with this setting though. An extreme difference between the natural count and the maximum count will result in your emission looking spotty over time.
 
