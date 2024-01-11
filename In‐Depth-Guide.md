@@ -91,11 +91,13 @@ If you want to open a previously saved particle effect, you can open it with the
 
 You may want to use a prebuilt template to start a new effect. Click the template button. Blank gives you a clean slate with no added options. That can actually be tedious to work with, so use another template that closely resembles the effect you want to make. Each one tries to highlight different techniques that can achieve some extraordinary results.
 
+![emitters](https://github.com/libgdx/gdx-particle-editor/assets/12948924/4400e83b-d850-4817-823d-834d73a27cd3)
+
 ### Emitter Properties
 
 Clicking an emitter in the Effect Emitters list makes it the selected emitter. Its properties are shown on the right side. These describe the behavior and appearance of the emitter and the particles it creates. There is a selection of default emitters that are always visible.
 
-![emitters](https://github.com/libgdx/gdx-particle-editor/assets/12948924/5e14021e-0ae6-4a5d-af7b-b64378467d0e)
+![emitter properties](https://github.com/libgdx/gdx-particle-editor/assets/12948924/5e14021e-0ae6-4a5d-af7b-b64378467d0e)
 
 You can add or remove optional emitters by clicking the properties button and check marking which ones to include. Note that unchecking a property doesn't just hide that option. It disables that feature entirely.
 
