@@ -171,7 +171,7 @@ Imagine you want your emitter to start slow, go fast, then slow down again inste
 
 You've generated a lot of particles. 2000 active particles is a bit excessive. You can use **Count** property to restrict how many particles can exist at a time. Set the max to 200. Be careful with this setting though. An extreme difference between the natural count and the maximum count will result in your emission looking spotty over time.
 
-![count-max](https://github.com/libgdx/gdx-particle-editor/assets/12948924/538298be-39de-4db7-94c9-7abd367e9420)
+![count-max](https://github.com/libgdx/gdx-particle-editor/assets/12948924/6a2af0e9-59f9-46a3-be78-e23b559cc129)
 
 Min count is a little peculiar. Normally this particle generates 1 particle per second. If you increase the min count to 10 it will create 10 particles instead of 1 at the start of the effect. It artificially increases the particle count until it's within the range. This actually might be useful if you need an effect to be full right away instead of building up to capacity.
 
