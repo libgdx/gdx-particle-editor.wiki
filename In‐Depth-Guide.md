@@ -189,7 +189,11 @@ A more advanced way to do that is to set the **Spawn Shape**. There are several 
 
 **Size** controls the width and height of particles in world units. By default you can modify both the x and y scale at the same time. Click "Split X and Y" to edit them separately. One checkbox that we've been ignoring is the "Relative" checkbox. Say you have graph going from low to high. This basically says that it starts at 60 and ends at 60. Clicking the "Relative" checkbox instead means that the high is added to the low. Now it's going from 60 to 120. Why not just make the values 60 and 120 directly? This is important to implement when you're using randomization. Setting the low to a range from 0 to 60 means that each particle will start at a random value up to 60. With "Relative" activated, it will grow to a size 60 more than this initial value. With "Relative" unchecked, it will grow to exactly 60 no matter what value it started as.
 
+![size](https://github.com/libgdx/gdx-particle-editor/assets/12948924/4da98f5f-6e07-4188-9902-f29d4b70a07d)
+
 Using relative values is an important technique to use with **Rotation**. This changes the rotation of the sprite throughout the life of the particle. Obviously you can't tell what direction a sprite is facing with the default ball image. Using an image with a clear direction illustrates how it works. In this example we're randomizing the image to point in any direction by setting the low value to the range 0-360. To make it turn, make the graph go from low to high and set the high value to 360. All the particles now end their life by pointing directly to the right no matter what they started at. That's a nice effect, but what if you intended the particle to do a full 360 degree turn? Check mark "Relative".
+
+![rotation](https://github.com/libgdx/gdx-particle-editor/assets/12948924/c6f42b8b-6bf9-49fc-b973-8e1c8da42456)
 
 #### Movement
 
