@@ -227,11 +227,17 @@ If gravity is vertical, then **Wind** is horizontal. Using it in combination wit
 
 Tint changes the color of the particle. As with all tinting in libGDX, it works best with a white image. Shades of gray and transparency are okay for variation and texture, but tinting does not work at all with black. You can click the node to bring up the color picker. Use a color swatch or mix your own color. You can save your own custom colors for use later by clicking the add button. Just keep in mind that you can only set the tint, not the alpha here. To change the color over the lifespan of the particle, you'll need to create more nodes. Click anywhere in the bar to create a new node. You can drag the node around to change the timing. Right click or double click to remove a node.
 
+![tint](https://github.com/libgdx/gdx-particle-editor/assets/12948924/8f8c79ed-23f3-418b-b074-ecca6ba918ff)
+
 Transparency is very similar, though you'll use a graph to modify the timeline values. Moving the node to the top makes the particles opaque. Moving the node down makes it transparent. You typically need to make your particles start and end being either transparent or have a size of zero. It's usually not appealing to see particles appear and disappear abruptly.
+
+![transparency](https://github.com/libgdx/gdx-particle-editor/assets/12948924/5efff7a7-117f-4a38-8d75-338b56d37b31)
 
 ## Saving and implementing in your libGDX game
 
 To save the particle effect, click the "Save" button. You will be prompted to choose a file. By default, it will copy your image files to the directory and create a text file. You can open this file in GDX Particle Editor by clicking "Open". If your particle effect is ready to be implemented in your game, copy the file and the images into the assets folder of your libGDX project. You can also just click "Export" in the editor to save a copy of the particle effect without affecting the original file.
+
+![saving](https://github.com/libgdx/gdx-particle-editor/assets/12948924/b77ec609-6d70-4d5b-ab48-92cdb5e75699)
 
 See the article on using [2D particle effects](https://libgdx.com/wiki/graphics/2d/2d-particleeffects) in libGDX. Although GDX Particle Editor exports the individual images, the responsible thing to do is to combine those images in a texture atlas. This is important to make sure your game runs smoothly. Please note that when you pack your texture atlas, you need to disable rotation and stripwhitespacex/stripwhitespacey for maximum compatibility.
 
@@ -240,6 +246,8 @@ Once you have a decent amount of experience making particle effects, try modifyi
 ## Settings
 
 The settings menu can be accessed from clicking the cog button in the lower right. These options affect the editor and not the preview display. Click the settings button in the preview to change those options.
+
+![settings-button](https://github.com/libgdx/gdx-particle-editor/assets/12948924/76723b90-a09f-40d5-a741-8456fd94764f)
 
 * **Maximum Undos**  
 To prevent the app from using too much memory, a limit must be set to the maximum number of undos that the app keeps in its history.
