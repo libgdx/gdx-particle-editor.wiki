@@ -159,6 +159,10 @@ These values are defined in milliseconds. So if you want an emitter to last 4 se
 
 Perhaps you don't want the emitter to start right way. Set a **Delay** (available from the add property menu). Using this in conjunction with duration can help chain multiple emitters together to make it appear as if one emitter happens after another.
 
+You can set a **Life Offset** to make the particles spawn with part of their life partially consumed already. So if you have a particle that starts pointing to the left and rotates to the right, you can set a life offset that causes it to start half way through the rotation. Why would you want to do that if you can just control the rotation directly? It makes more sense if you add some randomization. This way the starting point is random but it doesn't make the particle rotate at a slower or faster rate.
+
+You also have the "Independent" option for the Life and Life Offset properties. Usually the randomization affects all the particles in the same way each time the emitter is run. Selecting "independent" calculates a random value for every particle spawned. That allows you to have randomization all throughout your run.
+
 ![delay](https://github.com/libgdx/gdx-particle-editor/assets/12948924/b6d8a2be-1ef2-4d33-b534-2d64df0ccab8)
 
 **Emission** sets how many particles are created per second. A higher number means more particles are generated over time. You can set a range here if you want. A range means that you'll have a different emission every time the particle effect is run.
