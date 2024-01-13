@@ -165,7 +165,7 @@ You can set a **Life Offset** to make the particles spawn with part of their lif
 
 ![life-offset](https://github.com/libgdx/gdx-particle-editor/assets/12948924/06faeca4-356b-4336-bb46-0400e75e711b)
 
-You also have the "Independent" option for the Life and Life Offset properties. Usually the randomization affects all the particles in the same way each time the emitter is run. Selecting "independent" calculates a random value for every particle spawned. That allows you to have randomization all throughout your run.
+You also have the "Independent" option for the Life and Life Offset properties. Usually the randomization affects all the particles in the same way each time the emitter is run. Selecting "independent" calculates a random value for every particle spawned. That allows you to have more variation all throughout your run.
 
 **Emission** sets how many particles are created per second. A higher number means more particles are generated over time. You can set a range here if you want. A range means that you'll have a different emission every time the particle effect is run.
 
