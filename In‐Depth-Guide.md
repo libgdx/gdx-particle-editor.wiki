@@ -1,4 +1,4 @@
-Learn how to create a particle effects by following this guide! This is the text version of the tutorial video on GDX Particle Editor: https://youtu.be/8WlCWzoJEeY
+Learn how to create a particle effects by following this guide! This is the text version of the tutorial video on GDX Particle Editor: https://youtu.be/OlPg6C6O-Cg
 
 ![title](https://github.com/libgdx/gdx-particle-editor/assets/12948924/cc5825f4-674a-4e9d-a1d4-159e5ac799fd)
 
